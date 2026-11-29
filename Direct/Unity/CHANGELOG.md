@@ -1,6 +1,6 @@
 # Changelog
 
-## 11.0.0 - <release date>
+## 11.0.0 - Nov 29, 2026
 
 * Update to Kidoz Android SDK 11.0.0 and Kidoz iOS SDK 11.0.0. The External Dependency Manager pins are now `[11.0.0,12.0.0)` (Android) and `~> 11.0` (iOS)
 * Requires iOS 14.0 or higher (KidozSDK 10.1.3 needed 11.0). Unity 6 targets iOS 15.0 by default; older Unity projects may need to raise Target minimum iOS Version
