@@ -31,5 +31,9 @@ namespace KIDOZNativeInterface {
 		bool getIsRewardedLoaded();
 
 		void logMessage(string message);
+
+		string getSdkVersion();
+
+		string getPlayerVersion();
 	}
 }

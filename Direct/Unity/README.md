@@ -1,5 +1,9 @@
 # Kidoz Unity Plugin
 
+## Requirements
+- Android API level 21 or higher
+- iOS 14.0 or higher. Unity 6 targets iOS 15.0 by default; in older Unity versions raise **Player Settings > iOS > Target minimum iOS Version** to 14.0 or higher.
+
 ## Getting Started:
 
 If you don't have the [External Dependency Manager](https://github.com/googlesamples/unity-jar-resolver) already integrated in your project, please download and import [external-dependency-manager-1.2.177.unitypackage](/Direct/Unity/external-dependency-manager-1.2.177.unitypackage) into your project. 
@@ -14,43 +18,45 @@ See full usage example on our [Sample app Main scene script](/Direct/Unity/Sampl
 1. Select your relevant script file.
 2. Add ```using KidozSDK;``` in the using section of your code.
 
-#### SDK init callbacks events
-```java
+#### SDK initialization
+Set the init callback event handlers, then initialize the SDK with your publisher ID and security token:
+```csharp
 Kidoz.initSuccess += < onSDKInit >;
 Kidoz.initError += < onSDKInitFailed >;
+Kidoz.init("<publisher id>", "<security token>");
 ```
 
 #### Interstitial lifecycle methods callbacks:
 
 Invoke the following method to load an interstitial ad.
-```java
- Kidoz.loadInterstitialAd(false); // Set the flag isAutoShow to true if you want to automatically show ad when loaded.
-  ```
-Invoke the Following method to show the ad after onInterstitialLoaded callback is triggered.
-```java
+```csharp
+Kidoz.loadInterstitialAd();
+```
+Invoke the following method to show the ad after onInterstitialLoaded callback is triggered.
+```csharp
 Kidoz.showInterstitial();
 ```
 Before loading the first interstitial ad set following callback event handlers:
-```java
+```csharp
 Kidoz.onInterstitialLoaded += < onInterstitialLoaded >;
 Kidoz.onInterstitialFailedToLoad += < onInterstitialFailedToLoad >;
 Kidoz.onInterstitialShown += < onInterstitialShown >;
-Kidoz.onInterstitialFailedToShow += < onInterstitialFailedToShow;
-Kidoz.onInterstitialImpression += < onInterstitialImpression;
-Kidoz.onInterstitialClosed += < onInterstitialClosed;
+Kidoz.onInterstitialFailedToShow += < onInterstitialFailedToShow >;
+Kidoz.onInterstitialImpression += < onInterstitialImpression >;
+Kidoz.onInterstitialClosed += < onInterstitialClosed >;
 ```
 #### Rewarded lifecycle methods callbacks:
 
-Invoke the following method to load a rewarded ad. Set the flag isAutoShow to true if you want to automatically show ad when loaded.
-```java
- Kidoz.loadRewardedAd(false); // Set the flag isAutoShow to true if you want to automatically show ad when loaded.
-  ```
-Invoke the Following method to show the ad after onRewardedLoaded callback is triggered.
-```java
+Invoke the following method to load a rewarded ad.
+```csharp
+Kidoz.loadRewardedAd();
+```
+Invoke the following method to show the ad after onRewardedLoaded callback is triggered.
+```csharp
 Kidoz.showRewarded();
 ```
 Before loading the first rewarded ad set following callback event handlers:
-```java
+```csharp
 Kidoz.onRewardedLoaded += < onRewardedLoaded >;
 Kidoz.onRewardedFailedToLoad += < onRewardedFailedToLoad >;
 Kidoz.onRewardedShown += < onRewardedShown >;
@@ -62,24 +68,40 @@ Kidoz.onRewardedClosed += < onRewardedClosed >;
 
 ### Banner lifecycle methods callbacks:
 
-Invoke the following method to load and show a banner ad. 
-```java
-// Set the flag isAutoShow to false if you <u>don't</u> want to automatically show the banner once loaded.
-// Set the requested banner position: BOTTOM_CENTER,TOP_CENTER,TOP_LEFT,TOP_RIGHT,BOTTOM_LEFT,BOTTOM_RIGHT. 
- Kidoz.loadBanner(true, Kidoz.BANNER_POSITION.BOTTOM_CENTER); 
-  ```
-In case you choose to set the isAutoShow to false, invoke the Following method to show the banner after onBannerLoaded callback is triggered.
-```java
+Invoke the following method to load and show a banner ad.
+```csharp
+// Set the flag isAutoShow to false if you don't want to automatically show the banner once loaded.
+// Set the requested banner position: BOTTOM_CENTER, TOP_CENTER, TOP_LEFT, TOP_RIGHT, BOTTOM_LEFT, BOTTOM_RIGHT.
+Kidoz.loadBanner(true, Kidoz.BANNER_POSITION.BOTTOM_CENTER);
+```
+In case you choose to set the isAutoShow to false, invoke the following method to show the banner after onBannerLoaded callback is triggered.
+```csharp
 Kidoz.showBanner();
 ```
-Before loading the first rewarded ad set following callback event handlers:
-```java
-Kidoz.onBannerLoaded += onBannerLoaded;
-Kidoz.onBannerFailedToLoad += onBannerFailedToLoad;
-Kidoz.onBannerShown += onBannerShown;
-Kidoz.onBannerFailedToShow += onBannerFailedToShow;
-Kidoz.onBannerImpression += onBannerImpression;
-Kidoz.onBannerClosed += onBannerClosed;
+Hide the banner or move it with:
+```csharp
+Kidoz.hideBanner();
+Kidoz.setBannerPosition(Kidoz.BANNER_POSITION.TOP_CENTER);
+```
+Before loading the first banner ad set following callback event handlers:
+```csharp
+Kidoz.onBannerLoaded += < onBannerLoaded >;
+Kidoz.onBannerFailedToLoad += < onBannerFailedToLoad >;
+Kidoz.onBannerShown += < onBannerShown >;
+Kidoz.onBannerFailedToShow += < onBannerFailedToShow >;
+Kidoz.onBannerImpression += < onBannerImpression >;
+Kidoz.onBannerClosed += < onBannerClosed >;
+```
+Every callback receives a `string` argument.
+
+### Other methods
+```csharp
+Kidoz.isInitialised();            // true once the SDK finished initializing
+Kidoz.getIsInterstitialLoaded();  // true when an interstitial is ready to show
+Kidoz.getIsRewardedLoaded();      // true when a rewarded ad is ready to show
+Kidoz.getSdkVersion();            // native Kidoz SDK version
+Kidoz.getPlayerVersion();         // ad player version
+Kidoz.getPluginVersion();         // Unity plugin version
 ```
 
 ## iOS integration
@@ -126,7 +148,7 @@ private void onInterstitialShown(string  value)  {
 // pause your game 
 }
 
-private void onInterstitialClosed(string  value)
+private void onInterstitialClosed(string  value)  {
 // unmute/resume background sounds
 // resume your game 
 }
@@ -141,16 +163,16 @@ Setting the Kidoz.SetiOSAppPauseOnBackground(true);
 - Some Rewarded Ads may contain video with sound. In order to maximize the user experience, it is important to mute or pause game background sounds and pause the game flow while the Rewarded is displayed. This can be achieved by using `onRewardedShown` and `onRewardedClosed` callbacks:
 ```
 Kidoz.onRewardedShown += onRewardedShown;  
-Kidoz.rewardedClose += onRewardedClosed;
+Kidoz.onRewardedClosed += onRewardedClosed;
 ```
 ```
 
--(void)onRewardedShown {
+private void onRewardedShown(string value) {
 //mute/pause background sounds
 //pause your game 
 }
 
--(void)onRewardedClosed {
+private void onRewardedClosed(string value) {
 //unmute/resume background sounds
 //resume your game 
 }

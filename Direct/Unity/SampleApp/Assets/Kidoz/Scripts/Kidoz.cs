@@ -121,7 +121,7 @@ namespace KidozSDK
 		static private bool initFlag = false;
 		static private bool mPause = false;
 
-		static private string PLUGIN_VERSION = "10.0.0";
+		static private string PLUGIN_VERSION = "11.0.0";
 		private static Kidoz instance;
 		public static Kidoz Instance
 		{
@@ -168,9 +168,19 @@ namespace KidozSDK
 			return kidozin.isInitialised ( );
 		}
 
-		public static string getSdkVersion() 
+		public static string getSdkVersion()
 		{
 			return kidozin.getSdkVersion();
+		}
+
+		public static string getPlayerVersion()
+		{
+			return kidozin.getPlayerVersion();
+		}
+
+		public static string getPluginVersion()
+		{
+			return PLUGIN_VERSION;
 		}
 
 		//Basic function creation function.

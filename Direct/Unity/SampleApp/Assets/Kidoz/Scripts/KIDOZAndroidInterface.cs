@@ -3,7 +3,6 @@ using KIDOZNativeInterface;
 using System.Runtime.InteropServices;
 using System.Collections;
 using UnityEngine; 
-using UnityEngine.UI;
 
 namespace KIDOZAndroidInterface {
 #if UNITY_ANDROID
@@ -52,6 +51,14 @@ namespace KIDOZAndroidInterface {
 			}
 
 			return kidozBridgeObject.Call<string>("getSDKVersion");
+		}
+
+		public string getPlayerVersion(){
+			if (kidozBridgeObject == null) {
+				return "";
+			}
+
+			return kidozBridgeObject.Call<string>("getPlayerVersion");
 		}
 
 

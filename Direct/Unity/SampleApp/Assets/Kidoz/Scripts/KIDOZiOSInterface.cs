@@ -46,7 +46,10 @@ namespace KIDOZiOSInterface {
 
 		[DllImport("__Internal")]
 		private static extern IntPtr KidozGetSDKVersion();
-			
+
+		[DllImport("__Internal")]
+		private static extern IntPtr KidozGetPlayerVersion();
+
 		[DllImport("__Internal")]
 		private static extern void KidozLoadInterstitialAd();
 		
@@ -171,7 +174,13 @@ namespace KIDOZiOSInterface {
     		string version = Marshal.PtrToStringAnsi(versionPtr);
 			return version;
 		}
-		
+
+		public string getPlayerVersion()
+		{
+			IntPtr ptr = KidozGetPlayerVersion();
+			return ptr == IntPtr.Zero ? "" : (Marshal.PtrToStringAnsi(ptr) ?? "");
+		}
+
 		public void init(string developerID, string securityToken,string pluginVersion)
 		{			
 			KidozInit(developerID,securityToken,delegateMessageReceived,pluginVersion);			
