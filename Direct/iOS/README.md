@@ -25,7 +25,15 @@ See the following API integration documents:
 - [Swift](/Direct/iOS/SampleApp/SampleAppSwift) 
 - [Objective-C](/Direct/iOS/SampleApp/SampleAppObjc)
 
-Or look into our [SampleApp Workspace](/Direct/iOS/SampleApp).
+### Sample App
+
+The [SampleApp](/Direct/iOS/SampleApp) folder holds a Swift and an Objective-C sample, both built on the shared UI in `CommonSampleApp`. Open `SampleAppSwift/SampleAppSwift.xcodeproj` or `SampleAppObjc/SampleAppObjc.xcodeproj` in Xcode; it fetches the Kidoz SDK through Swift Package Manager.
+
+An app with no Swift code of its own, like the Objective-C sample, needs the Swift libraries on its library search path to link the SDK. The Objective-C sample adds them under **Build Settings > Library Search Paths**:
+```
+$(TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)
+/usr/lib/swift
+```
 
 ## Verbose Logging
 Verbose logging is off by default. Turn it on while integrating to see detailed SDK logs in the Xcode console, and turn it off before publishing your app.
