@@ -13,4 +13,9 @@
       </sources>
     </iosPod>
   </iosPods>
+  <remoteSwiftPackages>
+    <remoteSwiftPackage url="https://github.com/Kidoz-SDK/kidoz-levelplay-adapter-swift-package.git" version="3.0.0">
+      <swiftPackage name="KidozIronSourceAdapter" replacesPod="KidozIronSourceAdapter"/>
+    </remoteSwiftPackage>
+  </remoteSwiftPackages>
 </dependencies>

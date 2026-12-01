@@ -13,4 +13,9 @@
       </sources>
     </iosPod>
   </iosPods>
+  <remoteSwiftPackages>
+    <remoteSwiftPackage url="https://github.com/Kidoz-SDK/kidoz-applovin-adapter-swift-package.git" version="3.0.0">
+      <swiftPackage name="KidozApplovinAdapter" replacesPod="KidozApplovinAdapter"/>
+    </remoteSwiftPackage>
+  </remoteSwiftPackages>
 </dependencies>
