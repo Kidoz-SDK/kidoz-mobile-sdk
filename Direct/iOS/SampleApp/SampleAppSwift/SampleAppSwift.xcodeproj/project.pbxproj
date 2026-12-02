@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		42A3086D0DEBF1E637682C74 /* Pods_SampleAppSwift.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = F45484FB0356F9229762C955 /* Pods_SampleAppSwift.framework */; };
+		30363005A900FFA9F590C45B /* KidozSDK in Frameworks */ = {isa = PBXBuildFile; productRef = B3781AC23D07CFFD32841DF8 /* KidozSDK */; };
 		4C4114B02A77A764004FFE76 /* CommonSampleApp.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4C4114AF2A77A764004FFE76 /* CommonSampleApp.framework */; };
 		4C4114B12A77A764004FFE76 /* CommonSampleApp.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 4C4114AF2A77A764004FFE76 /* CommonSampleApp.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
 		4C4114B72A77ABF0004FFE76 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 4C4114B52A77ABF0004FFE76 /* Main.storyboard */; };
@@ -18,6 +18,23 @@
 		4CE524C42A6FC5D00098022F /* MainViewHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CE524C32A6FC5D00098022F /* MainViewHandler.swift */; };
 		4CE524C62A6FC6470098022F /* MainViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CE524C52A6FC6470098022F /* MainViewController.swift */; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		0AC0A498B07E758643D16545 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 38FABA8A8D2AE8E081B82A77 /* CommonSampleApp.xcodeproj */;
+			proxyType = 1;
+			remoteGlobalIDString = 4C41147B2A77A4BB004FFE76;
+			remoteInfo = CommonSampleApp;
+		};
+		4F582561D9AB2A682223771C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 38FABA8A8D2AE8E081B82A77 /* CommonSampleApp.xcodeproj */;
+			proxyType = 2;
+			remoteGlobalIDString = 4C41147C2A77A4BB004FFE76;
+			remoteInfo = Subproject;
+		};
+/* End PBXContainerItemProxy section */
 
 /* Begin PBXCopyFilesBuildPhase section */
 		4C4114B22A77A764004FFE76 /* Embed Frameworks */ = {
@@ -34,6 +51,7 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		38FABA8A8D2AE8E081B82A77 /* CommonSampleApp.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = CommonSampleApp.xcodeproj; path = ../CommonSampleApp/CommonSampleApp.xcodeproj; sourceTree = "<group>"; };
 		4C4114AF2A77A764004FFE76 /* CommonSampleApp.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; path = CommonSampleApp.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		4C4114B62A77ABF0004FFE76 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		4CE524942A6FBCCB0098022F /* SampleAppSwift.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SampleAppSwift.app; sourceTree = BUILT_PRODUCTS_DIR; };
@@ -44,9 +62,6 @@
 		4CE524A52A6FBCCC0098022F /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		4CE524C32A6FC5D00098022F /* MainViewHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainViewHandler.swift; sourceTree = "<group>"; };
 		4CE524C52A6FC6470098022F /* MainViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainViewController.swift; sourceTree = "<group>"; };
-		B228844F671A4560CC7F1C13 /* Pods-SampleAppSwift.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SampleAppSwift.debug.xcconfig"; path = "Target Support Files/Pods-SampleAppSwift/Pods-SampleAppSwift.debug.xcconfig"; sourceTree = "<group>"; };
-		EFC892C26D10D7A3E4FB4005 /* Pods-SampleAppSwift.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-SampleAppSwift.release.xcconfig"; path = "Target Support Files/Pods-SampleAppSwift/Pods-SampleAppSwift.release.xcconfig"; sourceTree = "<group>"; };
-		F45484FB0356F9229762C955 /* Pods_SampleAppSwift.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_SampleAppSwift.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -55,7 +70,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				4C4114B02A77A764004FFE76 /* CommonSampleApp.framework in Frameworks */,
-				42A3086D0DEBF1E637682C74 /* Pods_SampleAppSwift.framework in Frameworks */,
+				30363005A900FFA9F590C45B /* KidozSDK in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -68,7 +83,7 @@
 				4CE524962A6FBCCB0098022F /* SampleAppSwift */,
 				4CE524952A6FBCCB0098022F /* Products */,
 				4CE524AB2A6FC0F90098022F /* Frameworks */,
-				893EDBBB7C3A8A4334A3D15D /* Pods */,
+				38FABA8A8D2AE8E081B82A77 /* CommonSampleApp.xcodeproj */,
 			);
 			sourceTree = "<group>";
 		};
@@ -99,19 +114,16 @@
 			isa = PBXGroup;
 			children = (
 				4C4114AF2A77A764004FFE76 /* CommonSampleApp.framework */,
-				F45484FB0356F9229762C955 /* Pods_SampleAppSwift.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
-		893EDBBB7C3A8A4334A3D15D /* Pods */ = {
+		ECA213B61DCD16F886008F9B /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				B228844F671A4560CC7F1C13 /* Pods-SampleAppSwift.debug.xcconfig */,
-				EFC892C26D10D7A3E4FB4005 /* Pods-SampleAppSwift.release.xcconfig */,
+				B47D605149BE57D9C7CF6056 /* CommonSampleApp.framework */,
 			);
-			name = Pods;
-			path = ../Pods;
+			name = Products;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -121,18 +133,20 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 4CE524A82A6FBCCC0098022F /* Build configuration list for PBXNativeTarget "SampleAppSwift" */;
 			buildPhases = (
-				6406E8906B5259F271306CE5 /* [CP] Check Pods Manifest.lock */,
 				4CE524902A6FBCCB0098022F /* Sources */,
 				4CE524912A6FBCCB0098022F /* Frameworks */,
 				4CE524922A6FBCCB0098022F /* Resources */,
 				4C4114B22A77A764004FFE76 /* Embed Frameworks */,
-				F6FA7AEB0D2206CEFCCF6D99 /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				DE269357A10282C2886C0A78 /* PBXTargetDependency */,
 			);
 			name = SampleAppSwift;
+			packageProductDependencies = (
+				B3781AC23D07CFFD32841DF8 /* KidozSDK */,
+			);
 			productName = SampleApp;
 			productReference = 4CE524942A6FBCCB0098022F /* SampleAppSwift.app */;
 			productType = "com.apple.product-type.application";
@@ -161,14 +175,33 @@
 				Base,
 			);
 			mainGroup = 4CE5248B2A6FBCCB0098022F;
+			packageReferences = (
+				F510F65861FE8D861B975C68 /* XCRemoteSwiftPackageReference "kidoz-sdk-swift-package" */,
+			);
 			productRefGroup = 4CE524952A6FBCCB0098022F /* Products */;
 			projectDirPath = "";
+			projectReferences = (
+				{
+					ProductGroup = ECA213B61DCD16F886008F9B /* Products */;
+					ProjectRef = 38FABA8A8D2AE8E081B82A77 /* CommonSampleApp.xcodeproj */;
+				},
+			);
 			projectRoot = "";
 			targets = (
 				4CE524932A6FBCCB0098022F /* SampleAppSwift */,
 			);
 		};
 /* End PBXProject section */
+
+/* Begin PBXReferenceProxy section */
+		B47D605149BE57D9C7CF6056 /* CommonSampleApp.framework */ = {
+			isa = PBXReferenceProxy;
+			fileType = wrapper.framework;
+			path = CommonSampleApp.framework;
+			remoteRef = 4F582561D9AB2A682223771C /* PBXContainerItemProxy */;
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+/* End PBXReferenceProxy section */
 
 /* Begin PBXResourcesBuildPhase section */
 		4CE524922A6FBCCB0098022F /* Resources */ = {
@@ -183,48 +216,6 @@
 		};
 /* End PBXResourcesBuildPhase section */
 
-/* Begin PBXShellScriptBuildPhase section */
-		6406E8906B5259F271306CE5 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-SampleAppSwift-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		F6FA7AEB0D2206CEFCCF6D99 /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-SampleAppSwift/Pods-SampleAppSwift-resources-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			name = "[CP] Copy Pods Resources";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-SampleAppSwift/Pods-SampleAppSwift-resources-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-SampleAppSwift/Pods-SampleAppSwift-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-/* End PBXShellScriptBuildPhase section */
-
 /* Begin PBXSourcesBuildPhase section */
 		4CE524902A6FBCCB0098022F /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
@@ -238,6 +229,14 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		DE269357A10282C2886C0A78 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = CommonSampleApp;
+			targetProxy = 0AC0A498B07E758643D16545 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin PBXVariantGroup section */
 		4C4114B52A77ABF0004FFE76 /* Main.storyboard */ = {
@@ -375,7 +374,6 @@
 		};
 		4CE524A92A6FBCCC0098022F /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = B228844F671A4560CC7F1C13 /* Pods-SampleAppSwift.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -410,7 +408,6 @@
 		};
 		4CE524AA2A6FBCCC0098022F /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = EFC892C26D10D7A3E4FB4005 /* Pods-SampleAppSwift.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -465,6 +462,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		F510F65861FE8D861B975C68 /* XCRemoteSwiftPackageReference "kidoz-sdk-swift-package" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Kidoz-SDK/kidoz-sdk-swift-package";
+			requirement = {
+				kind = exactVersion;
+				version = 11.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		B3781AC23D07CFFD32841DF8 /* KidozSDK */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = F510F65861FE8D861B975C68 /* XCRemoteSwiftPackageReference "kidoz-sdk-swift-package" */;
+			productName = KidozSDK;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 4CE5248C2A6FBCCB0098022F /* Project object */;
 }

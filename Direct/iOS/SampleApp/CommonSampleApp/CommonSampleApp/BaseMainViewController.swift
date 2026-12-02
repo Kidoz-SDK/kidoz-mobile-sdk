@@ -7,7 +7,6 @@
 
 import UIKit
 import MessageUI
-import KidozSDK
 
 @objc public class BaseMainViewController: UIViewController, MFMailComposeViewControllerDelegate {
     
