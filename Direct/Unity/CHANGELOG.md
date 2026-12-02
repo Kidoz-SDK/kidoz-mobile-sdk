@@ -2,7 +2,7 @@
 
 ## 11.0.0 - Nov 29, 2026
 
-* Update to Kidoz Android SDK 11.0.0 and Kidoz iOS SDK 11.0.0. The External Dependency Manager pins are now `[11.0.0,12.0.0)` (Android) and `~> 11.0` (iOS)
+* Update to Kidoz Android SDK 11.0.0 and Kidoz iOS SDK 11.0.0. The External Dependency Manager pins are now `[11.0.0,12.0.0)` (Android) and, on iOS, the Swift package `kidoz-sdk-swift-package` from 11.0.0 up to the next major, no longer a pod. iOS needs External Dependency Manager 1.2.187 or later with its Swift Package Manager setting on
 * Requires iOS 14.0 or higher (KidozSDK 10.1.3 needed 11.0). Unity 6 targets iOS 15.0 by default; older Unity projects may need to raise Target minimum iOS Version
 * Add `Kidoz.getPlayerVersion()` and `Kidoz.getPluginVersion()`
 * The plugin no longer needs `com.unity.ugui`

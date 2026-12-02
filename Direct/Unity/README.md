@@ -6,7 +6,7 @@
 
 ## Getting Started:
 
-If you don't have the [External Dependency Manager](https://github.com/googlesamples/unity-jar-resolver) already integrated in your project, please download and import [external-dependency-manager-1.2.177.unitypackage](/Direct/Unity/external-dependency-manager-1.2.177.unitypackage) into your project. 
+If you don't have the [External Dependency Manager](https://github.com/googlesamples/unity-jar-resolver) already integrated in your project, download and import version 1.2.187 or later from its [releases](https://github.com/googlesamples/unity-jar-resolver/releases) into your project. The Kidoz iOS SDK is a Swift package, so keep the External Dependency Manager's Swift Package Manager setting on (the default).
 
 Download and import [KidozUnityPlugin.unitypackage](/Direct/Unity/KidozUnityPlugin.unitypackage) into your project's Asset Folder.
 

@@ -6,11 +6,9 @@
       </repositories>
     </androidPackage>
   </androidPackages>
-  <iosPods>
-    <iosPod name="KidozAdmobAdapter" version="3.0.0">
-      <sources>
-        <source>https://github.com/CocoaPods/Specs</source>
-      </sources>
-    </iosPod>
-  </iosPods>
+  <remoteSwiftPackages>
+    <remoteSwiftPackage url="https://github.com/Kidoz-SDK/kidoz-admob-adapter-swift-package.git" version="3.0.0">
+      <swiftPackage name="KidozAdmobAdapter"/>
+    </remoteSwiftPackage>
+  </remoteSwiftPackages>
 </dependencies>
