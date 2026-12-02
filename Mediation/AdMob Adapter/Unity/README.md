@@ -1,11 +1,19 @@
 # Kidoz AdMob Adapter Unity Package
 
-The Kidoz Admob Adapter was built and tested with Google Mobile Ads Unity Plugin v9.5.0<BR>
+On iOS the Kidoz Admob Adapter needs Google Mobile Ads Unity Plugin 11.7.0 or later, see [iOS: Swift Package Manager](#ios-swift-package-manager).<BR>
 Check out the [AdMob Unity Plugin Documentation](https://developers.google.com/admob/unity/start) for app level integration.
 
 ## Integration Steps:
 
 Download and import [KidozAdmobAdapter.unitypackage](/Mediation/AdMob%20Adapter/Unity/KidozAdmobAdapter.unitypackage) into your project's Asset Folder.
+
+## iOS: Swift Package Manager
+
+On iOS the Kidoz SDK and the Kidoz Admob Adapter are Swift packages, so the Google Mobile Ads SDK has to come as one too:
+- Google Mobile Ads Unity Plugin 11.7.0 or later, which declares the Google Mobile Ads SDK as a Swift package.
+- External Dependency Manager for Unity (EDM4U) 1.2.189 or later, with its Swift Package Manager setting on (the default). See [Getting Started](/Direct/Unity#getting-started) of the Kidoz Unity Plugin.
+
+With an older Google Mobile Ads Unity Plugin, which declares the Google Mobile Ads SDK as a CocoaPod, update it. If you can't, turn EDM4U's Swift Package Manager setting off and stay on the last Kidoz packages on CocoaPods: the [Kidoz Unity Plugin 11.0.0](https://github.com/Kidoz-SDK/kidoz-mobile-sdk/blob/4664f4573cf3363d4678afe49af4a93eb5c593e1/Direct/Unity/KidozUnityPlugin.unitypackage) and the [Kidoz Admob Adapter 3.0.0](https://github.com/Kidoz-SDK/kidoz-mobile-sdk/blob/4664f4573cf3363d4678afe49af4a93eb5c593e1/Mediation/AdMob%20Adapter/Unity/KidozAdmobAdapter.unitypackage).
 
 ## iOS integration
 

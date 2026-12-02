@@ -8,15 +8,12 @@ Kidoz SDK is written in Objective-C and Swift.
 
 ## Getting Started
 
-Add the following line to your Podfile:
-```
-pod 'KidozSDK', '11.0.0'
-```
-
-To add it with Swift Package Manager, open **File > Add Package Dependencies…** in Xcode, enter the package URL below, set the dependency rule to **Exact Version** `11.0.0`, and add the `KidozSDK` product to your app target:
+Add the Kidoz SDK with Swift Package Manager: open **File > Add Package Dependencies…** in Xcode, enter the package URL below, set the dependency rule to **Exact Version** `11.0.0`, and add the `KidozSDK` product to your app target:
 ```
 https://github.com/Kidoz-SDK/kidoz-sdk-swift-package
 ```
+
+The last Kidoz SDK version on CocoaPods is 11.0.0; move to Swift Package Manager to get later versions.
 
 ## API Usage and Sample App
 

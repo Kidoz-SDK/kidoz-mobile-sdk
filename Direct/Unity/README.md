@@ -6,7 +6,11 @@
 
 ## Getting Started:
 
-If you don't have the [External Dependency Manager](https://github.com/googlesamples/unity-jar-resolver) already integrated in your project, download and import version 1.2.187 or later from its [releases](https://github.com/googlesamples/unity-jar-resolver/releases) into your project. The Kidoz iOS SDK is a Swift package, so keep the External Dependency Manager's Swift Package Manager setting on (the default).
+If you don't have the [External Dependency Manager for Unity (EDM4U)](https://github.com/googlesamples/unity-jar-resolver) already integrated in your project, download and import version 1.2.189 or later from its [releases](https://github.com/googlesamples/unity-jar-resolver/releases) into your project. AppLovin MAX needs 1.2.189 or later: with an older version its AppLovin SDK isn't embedded in the app and the app crashes at launch.
+
+The Kidoz iOS SDK is a Swift package only, so keep EDM4U's Swift Package Manager setting on (the default, under **Assets > External Dependency Manager > iOS Resolver > Settings**). The last Kidoz SDK version on CocoaPods is 11.0.0: if you have to keep the setting off, stay on the [11.0.0 plugin package that uses it](https://github.com/Kidoz-SDK/kidoz-mobile-sdk/blob/4664f4573cf3363d4678afe49af4a93eb5c593e1/Direct/Unity/KidozUnityPlugin.unitypackage).
+
+Google has deprecated EDM4U (its repository is archived) in favor of Unity's own [External Dependency Manager](https://docs.unity3d.com/Packages/com.unity.external-dependency-manager@2.1/manual/index.html) package (`com.unity.external-dependency-manager` 2.x, Unity 2022.3 and later). It reads the same dependency files, but the Kidoz packages are tested with EDM4U, so use EDM4U 1.2.189 or later for now, and keep only one of the two dependency managers in your project.
 
 Download and import [KidozUnityPlugin.unitypackage](/Direct/Unity/KidozUnityPlugin.unitypackage) into your project's Asset Folder.
 
@@ -15,7 +19,7 @@ Download and import [KidozUnityPlugin.unitypackage](/Direct/Unity/KidozUnityPlug
 ## Sample App
 
 The [SampleApp](/Direct/Unity/SampleApp) project (Unity 2021.3) holds only the sample's own scenes and scripts, so it reports compile errors until the plugin is in: when Unity offers Safe Mode on first open, choose **Ignore**. Then import:
-1. The [External Dependency Manager](https://github.com/googlesamples/unity-jar-resolver/releases), version 1.2.187 or later.
+1. The [External Dependency Manager for Unity (EDM4U)](https://github.com/googlesamples/unity-jar-resolver/releases), version 1.2.189 or later.
 2. [KidozUnityPlugin.unitypackage](/Direct/Unity/KidozUnityPlugin.unitypackage).
 
 ## Using the SDK
