@@ -8,7 +8,7 @@
   </androidPackages>
   <remoteSwiftPackages>
     <remoteSwiftPackage url="https://github.com/Kidoz-SDK/kidoz-admob-adapter-swift-package.git" version="3.0.0">
-      <swiftPackage name="KidozAdmobAdapter" replacesPod="KidozAdmobAdapter"/>
+      <swiftPackage name="KidozAdmobAdapter"/>
     </remoteSwiftPackage>
   </remoteSwiftPackages>
 </dependencies>

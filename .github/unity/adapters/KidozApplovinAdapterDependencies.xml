@@ -8,7 +8,7 @@
   </androidPackages>
   <remoteSwiftPackages>
     <remoteSwiftPackage url="https://github.com/Kidoz-SDK/kidoz-applovin-adapter-swift-package.git" version="3.0.0">
-      <swiftPackage name="KidozApplovinAdapter" replacesPod="KidozApplovinAdapter"/>
+      <swiftPackage name="KidozApplovinAdapter"/>
     </remoteSwiftPackage>
   </remoteSwiftPackages>
 </dependencies>
