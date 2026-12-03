@@ -7,6 +7,7 @@
 * Add `Kidoz.getPlayerVersion()` and `Kidoz.getPluginVersion()`
 * The plugin no longer needs `com.unity.ugui`
 * The 3.0.0 mediation adapters require plugin 11.x
+* The last packages on CocoaPods, for projects that keep External Dependency Manager's Swift Package Manager setting off: [Kidoz Unity Plugin 11.0.0](https://github.com/Kidoz-SDK/kidoz-mobile-sdk/blob/4664f4573cf3363d4678afe49af4a93eb5c593e1/Direct/Unity/KidozUnityPlugin.unitypackage), [Kidoz Admob Adapter 3.0.0](https://github.com/Kidoz-SDK/kidoz-mobile-sdk/blob/4664f4573cf3363d4678afe49af4a93eb5c593e1/Mediation/AdMob%20Adapter/Unity/KidozAdmobAdapter.unitypackage), [Kidoz Applovin Max Adapter 3.0.0](https://github.com/Kidoz-SDK/kidoz-mobile-sdk/blob/4664f4573cf3363d4678afe49af4a93eb5c593e1/Mediation/AppLovin%20Max%20Adapter/Unity/KidozApplovinAdapter.unitypackage), [Kidoz ironSource Adapter 3.0.0](https://github.com/Kidoz-SDK/kidoz-mobile-sdk/blob/4664f4573cf3363d4678afe49af4a93eb5c593e1/Mediation/IronSource%20LevelPlay%20Adapter/Unity/KidozIronSourceAdapter.unitypackage). Later versions are Swift packages only
 
 ## 10.0.1 - Nov 30, 2025
 
