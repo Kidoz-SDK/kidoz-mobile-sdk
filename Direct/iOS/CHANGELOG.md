@@ -4,7 +4,7 @@
 ## 11.0.0 - Nov 26, 2026
 - Requires iOS 14.0 or higher and Xcode 26.2 or higher
 - Add `Kidoz.setVerboseLogging(_:)` (`[Kidoz setVerboseLogging:]`) to turn detailed SDK logs on while integrating
-- The SDK is now distributed through Swift Package Manager 
+- Distributed through Swift Package Manager
 
 
 ## 10.1.5 - Feb 09, 2026
