@@ -15,8 +15,6 @@ Add the Kidoz ironSource Adapter with Swift Package Manager: open **File > Add P
 https://github.com/Kidoz-SDK/kidoz-levelplay-adapter-swift-package
 ```
 
-The last Kidoz ironSource Adapter version on CocoaPods is 3.0.0; move to Swift Package Manager to get later versions.
-
 ## iOS SKAdNetwork Support
 
 Please make sure to include the Kidoz ad network ID in your app property list file (Info.plist):

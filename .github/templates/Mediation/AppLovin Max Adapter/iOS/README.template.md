@@ -15,8 +15,6 @@ Add the adapter with Swift Package Manager: open **File > Add Package Dependenci
 https://github.com/Kidoz-SDK/kidoz-applovin-adapter-swift-package
 ```
 
-The last Kidoz Applovin Adapter version on CocoaPods is 3.0.0; move to Swift Package Manager to get later versions.
-
 ## iOS SKAdNetwork Support
 
 Please make sure to include the Kidoz ad network ID in your app property list file (Info.plist):

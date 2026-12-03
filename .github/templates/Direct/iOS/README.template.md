@@ -13,8 +13,6 @@ Add the Kidoz SDK with Swift Package Manager: open **File > Add Package Dependen
 https://github.com/Kidoz-SDK/kidoz-sdk-swift-package
 ```
 
-The last Kidoz SDK version on CocoaPods is 11.0.0; move to Swift Package Manager to get later versions.
-
 ## API Usage and Sample App
 
 See the following API integration documents:
