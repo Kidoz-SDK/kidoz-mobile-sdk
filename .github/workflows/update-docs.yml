@@ -142,14 +142,19 @@ jobs:
                       echo "Updated Kidoz SDK version to $VERSION in $DEPENDENCY_FILE"
 
                     elif [ "$OS_KEY" = "ios" ]; then
-                      PODFILE="$TARGET_PATH/SampleApp/Podfile"
-                      if [ ! -f "$PODFILE" ]; then
-                        echo "Podfile $PODFILE not found!"
-                        exit 1
-                      fi
-                      # Replace the Kidoz SDK version dynamically in the pod definition
-                      sed -i "s/\(pod 'KidozSDK',\s*'\).*\('\)/\1$VERSION\2/" "$PODFILE"
-                      echo "Updated Kidoz SDK version to $VERSION in $PODFILE"
+                      # The sample apps take the SDK as a Swift package: set the exact version of that package reference
+                      for PROJECT in "$TARGET_PATH/SampleApp/SampleAppSwift/SampleAppSwift.xcodeproj/project.pbxproj" "$TARGET_PATH/SampleApp/SampleAppObjc/SampleAppObjc.xcodeproj/project.pbxproj"; do
+                        if [ ! -f "$PROJECT" ]; then
+                          echo "Project $PROJECT not found!"
+                          exit 1
+                        fi
+                        VERSION="$VERSION" perl -0pi -e 's/(kidoz-sdk-swift-package";\s*requirement = \{\s*kind = exactVersion;\s*version = )[^;]+/${1}$ENV{VERSION}/' "$PROJECT"
+                        if ! grep -q "version = $VERSION;" "$PROJECT"; then
+                          echo "Could not set the Kidoz SDK package version in $PROJECT"
+                          exit 1
+                        fi
+                        echo "Updated Kidoz SDK version to $VERSION in $PROJECT"
+                      done
 
                     else
                       echo "Unknown OS: $OS_KEY"

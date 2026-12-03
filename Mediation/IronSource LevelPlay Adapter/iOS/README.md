@@ -10,12 +10,7 @@ Check out the [ironSource Integration Documentation](https://developers.is.com/i
 
 ## Integration Steps:
 
-To add Kidoz ironSource Adapter to your project with CocoaPods:
-```
-pod 'KidozIronSourceAdapter', '3.0.0'
-```
-
-To add it with Swift Package Manager, open **File > Add Package Dependencies…** in Xcode, enter the package URL below, set the dependency rule to **Exact Version** `3.0.0`, and add the `KidozIronSourceAdapter` product to your app target:
+Add the Kidoz ironSource Adapter with Swift Package Manager: open **File > Add Package Dependencies…** in Xcode, enter the package URL below, set the dependency rule to **Exact Version** `3.0.0`, and add the `KidozIronSourceAdapter` product to your app target:
 ```
 https://github.com/Kidoz-SDK/kidoz-levelplay-adapter-swift-package
 ```
